@@ -159,8 +159,8 @@ class ColumnExamples extends StatelessWidget {
               padding: const EdgeInsets.all(12),
               color: Colors.grey.shade200,
               child: Column(
-                // Cambia esto para observar el comportamiento:
-                crossAxisAlignment: CrossAxisAlignment.start, // center, end
+                
+                crossAxisAlignment: CrossAxisAlignment.end, 
                 children: [
                   Row(
                     children: const [
